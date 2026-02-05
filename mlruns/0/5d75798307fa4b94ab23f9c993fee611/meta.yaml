@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/5d75798307fa4b94ab23f9c993fee611/artifacts
+end_time: 1770215113878
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 5d75798307fa4b94ab23f9c993fee611
+run_name: omniscient-jay-557
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770215113706
+status: 4
+tags: []
+user_id: prasoon

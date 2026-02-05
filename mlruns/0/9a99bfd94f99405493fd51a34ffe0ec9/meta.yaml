@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/9a99bfd94f99405493fd51a34ffe0ec9/artifacts
+end_time: 1770214616921
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9a99bfd94f99405493fd51a34ffe0ec9
+run_name: handsome-finch-937
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770214616892
+status: 3
+tags: []
+user_id: prasoon

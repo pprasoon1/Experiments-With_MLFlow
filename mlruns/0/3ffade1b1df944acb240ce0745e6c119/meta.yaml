@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/3ffade1b1df944acb240ce0745e6c119/artifacts
+end_time: 1770214498817
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 3ffade1b1df944acb240ce0745e6c119
+run_name: stately-boar-658
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770214498786
+status: 3
+tags: []
+user_id: prasoon

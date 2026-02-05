@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/2576972a1cd547f6a066c39593c380ad/artifacts
+end_time: 1770215139044
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2576972a1cd547f6a066c39593c380ad
+run_name: handsome-gull-888
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770215138864
+status: 3
+tags: []
+user_id: prasoon

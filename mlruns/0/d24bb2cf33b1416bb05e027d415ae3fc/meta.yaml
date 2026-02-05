@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/d24bb2cf33b1416bb05e027d415ae3fc/artifacts
+end_time: 1770215019125
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d24bb2cf33b1416bb05e027d415ae3fc
+run_name: adaptable-cat-938
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770215018329
+status: 4
+tags: []
+user_id: prasoon

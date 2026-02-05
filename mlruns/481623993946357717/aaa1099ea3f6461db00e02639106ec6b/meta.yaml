@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/481623993946357717/aaa1099ea3f6461db00e02639106ec6b/artifacts
+end_time: 1770281448535
+entry_point_name: ''
+experiment_id: '481623993946357717'
+lifecycle_stage: active
+run_id: aaa1099ea3f6461db00e02639106ec6b
+run_name: defiant-bat-287
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770281446793
+status: 3
+tags: []
+user_id: prasoon

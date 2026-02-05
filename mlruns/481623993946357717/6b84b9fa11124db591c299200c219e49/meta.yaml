@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/481623993946357717/6b84b9fa11124db591c299200c219e49/artifacts
+end_time: 1770281410155
+entry_point_name: ''
+experiment_id: '481623993946357717'
+lifecycle_stage: active
+run_id: 6b84b9fa11124db591c299200c219e49
+run_name: aged-stoat-819
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770281409976
+status: 4
+tags: []
+user_id: prasoon
